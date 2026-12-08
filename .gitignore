@@ -1,0 +1,6 @@
+.*
+!.gitignore
+.*.swp
+*.bak
+__pycache__/
+!.tinatopdir
